@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ödeme</string>
+    <string name="payment_title">Ödeme Yöntemini Seçiniz</string>
+    <string name="card_payment">Kart ile ödeme</string>
+    <string name="masterpass">masterpass</string>
+    <string name="garanti_pay">GarantiPay ile Ödeme</string>
+    <string name="garanti_pay_logo">Garanti pay</string>
+    <string name="bkm_express">BKM Express ile Ödeme</string>
+    <string name="bonus_flag_info">BonusFlaş veya Garanti BBVA uygulamasında ödemenizi tamamladıktan sonra File Market\'e yönlendirilirsiniz.</string>
+    <string name="more_info">Daha Fazla Bilgi</string>
+    <string name="complete_order_info">\'Siparişi Tamamla\' butonuna tıkladığınızda, cihazınızda yüklü olan BonusFlaş veya Garanti BBVA uygulamasına yönlendirilirsiniz. Uygulamalar yüklü değilse, uygulamaları indirmeniz için yönlendirilirsiniz.</string>
+    <string name="credit_selection_info">BonusFlaş veya Garanti BBVA uygulamasında, ödeme yapmak istediğiniz kredi kartınızı seçin.</string>
+    <string name="completion_info">Ödemenizi tamamladıktan sonra File Market\'e yönlendirilirsiniz ve siparişiniz oluşturulur.</string>
+</resources>
